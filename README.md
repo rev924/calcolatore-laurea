@@ -24,8 +24,6 @@ La media viene calcolata utilizzando i CFU associati a ciascun esame, con un tot
 
 Base di laurea = Media ponderata x (110/30)
 
-$\theta[\arcsec]=\frac{s[Au]}{d[pc]}$
-
 **Punti velocita'**
 
 Punti velocita' = CFU acquisiti entro il 30 settembre del terzo anno di iscrizione × 0,035
